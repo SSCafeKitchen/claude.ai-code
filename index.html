@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salt Spring Cafe & Kitchen</title>
+<meta name="description" content="Organic, fair-trade coffee and handmade island food in Ganges, Salt Spring Island, BC. Hours, menu, art shows, events, rentals and catering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: warm, local, unfussy island cafe
+   IDEA a printed cafe menu and gallery card: Ganges harbour at morning, steam rising
+   PICTURE layered harbour scene: Mt Maxwell, forest, water, sailboats, a big cup on the dock
+   COLOUR white ground, deep sea-forest green #14483f dominant, morning peach #f6c8a4 support, coffee-cherry red #c8402a accent
+   TYPE Fraunces display + Figtree text
+   LAYOUT nav, title across the top, scene full width beneath, hours strip; menu in three columns; art gallery; events list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a18);--ink:light-dark(#16201e,#eef3f1);--soft:light-dark(#4a5654,#b5c2bf);--green:light-dark(#14483f,#7fc4b2);--deep:light-dark(#14483f,#10302b);--peach:light-dark(#f6c8a4,#5a3b2a);--tint:light-dark(#eef5f2,#14251f);--red:light-dark(#c8402a,#ff7a5c);--line:light-dark(#d6e2de,#26403a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:22px;font-weight:500}
+a{color:inherit}img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--red);color:#fff;border:2px solid var(--red)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.nw{white-space:nowrap}.sample{font-size:14px;color:var(--soft);margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:20px;text-decoration:none;color:var(--green);margin-right:auto}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:600;font-size:15px}
+.links a{text-decoration:none;padding:6px 0}.links a:hover{color:var(--red)}
+@media(max-width:600px){.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top">Salt Spring Cafe &amp; Kitchen</a>
+  <div class="links"><a href="#menu">Menu</a><a href="#art">Art</a><a href="#events">Events</a><a href="#visit">Visit</a><a href="#story">Our story</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 40px;align-items:end}
+.hero h1{font-size:clamp(40px,6.4vw,76px);color:var(--green)}
+.hero p{margin:0;color:var(--soft);font-size:18px;max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.scene{display:block;width:100%;height:clamp(280px,42vw,520px);margin-top:clamp(24px,3vw,40px)}
+.steam path{animation:rise 5s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:1.6s}.steam path:nth-child(3){animation-delay:3.2s}
+@keyframes rise{0%{opacity:0;transform:translateY(20px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-40px)}}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <h1>Salt Spring Cafe &amp; Kitchen</h1>
+    <div>
+      <p>Organic, fair-trade coffee and handmade island food in the heart of Ganges, served in the spot where the first cup of Salt Spring Coffee was poured in 1996.</p>
+      <div class="cta"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="#visit">Hours &amp; directions</a></div>
+    </div>
+  </div>
+</div>
+<svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Ganges harbour in the morning: green hills, sailboats and a steaming cup of coffee on the dock">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde6d2"/><stop offset="1" stop-color="#f6c8a4"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8f8a"/><stop offset="1" stop-color="#14483f"/></linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e9e6"/></linearGradient>
+    <g id="tree"><path d="M0 0 L-16 34 L-7 34 L-20 62 L20 62 L7 34 L16 34 Z"/></g>
+    <g id="boat"><path d="M-34 0 L34 0 L24 12 L-24 12 Z" fill="#fff"/><path d="M2 -2 L2 -66 L30 -4 Z" fill="#fff"/><path d="M-2 -6 L-2 -50 L-24 -6 Z" fill="#fde6d2"/><rect x="-1" y="-68" width="2" height="68" fill="#16201e"/></g>
+  </defs>
+  <rect width="1200" height="520" fill="url(#sky)"/>
+  <circle cx="930" cy="150" r="58" fill="#fff4e8"/>
+  <path d="M0 250 C140 170 260 150 380 190 C470 120 600 90 720 160 C820 120 940 150 1040 200 C1110 180 1160 190 1200 200 L1200 330 L0 330 Z" fill="#a9c9bd"/>
+  <path d="M0 290 C120 240 230 230 330 260 C430 220 540 230 640 270 C760 230 880 240 980 280 C1080 260 1150 265 1200 280 L1200 340 L0 340 Z" fill="#5f9c8a"/>
+  <g id="forest" fill="#245f52"></g>
+  <rect y="318" width="1200" height="202" fill="url(#sea)"/>
+  <g stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" id="ripples"></g>
+  <use href="#boat" x="260" y="352"/><use href="#boat" x="430" y="372"/><use href="#boat" x="1080" y="360"/>
+  <rect y="430" width="1200" height="90" fill="#7a4a2e"/>
+  <rect y="430" width="1200" height="10" fill="#9c6640"/>
+  <g fill="#5c361f" id="planks"></g>
+  <g transform="translate(700 300)">
+    <ellipse cx="80" cy="132" rx="120" ry="14" fill="#000" opacity=".22"/>
+    <path d="M150 40 C210 40 210 110 148 104" fill="none" stroke="#e3e9e6" stroke-width="16"/>
+    <path d="M0 20 L160 20 L146 120 C144 130 136 134 126 134 L34 134 C24 134 16 130 14 120 Z" fill="url(#cup)"/>
+    <rect x="0" y="14" width="160" height="14" rx="7" fill="#fff"/>
+    <ellipse cx="80" cy="21" rx="74" ry="6" fill="#5a2e17"/>
+    <path d="M12 62 L152 62 L149 84 L9 84 Z" fill="#c8402a"/>
+    <g class="steam" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".9">
+      <path d="M50 0 C30 -30 70 -50 50 -84"/><path d="M82 -4 C62 -36 102 -58 82 -96"/><path d="M114 0 C94 -30 134 -50 114 -80"/>
+    </g>
+  </g>
+</svg>
+</header>
+
+<style>
+.hours{background:var(--deep);color:#eef6f3}
+.hours .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 36px;padding-block:18px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#7fe0b0;margin-right:8px;vertical-align:1px}
+.dot.off{background:#f39a85}
+#status{font-weight:700;font-size:19px}
+.hours span,.hours a{white-space:nowrap}
+</style>
+<div class="band hours" style="padding-block:0"><div class="wrap">
+  <span id="status"><i class="dot"></i>Open daily until 3 pm</span>
+  <span id="hrs-short"></span>
+  <span class="addr-line"></span>
+  <a class="phone-link"></a>
+</div></div>
+
+<style>
+.menu .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:28px}
+.menu .head p{margin:0;color:var(--soft);max-width:36em}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--tint);color:var(--green)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{background:var(--tint);border-radius:18px;padding:24px 24px 18px}
+.card h3{color:var(--green);margin-bottom:4px}
+.card .sub{font-size:14px;color:var(--soft);margin:0 0 14px}
+.card h4{font-size:14px;margin:18px 0 6px;color:var(--red);font-weight:700}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:9px 0;border-top:1px dashed var(--line)}
+.item b{font-weight:600}.item .p{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.item small{grid-column:1/-1;color:var(--soft);font-size:14px;line-height:1.4}
+.v{font-size:13px;font-weight:700;color:var(--green);margin-left:6px}
+.note{font-size:14px;color:var(--soft);margin-top:20px}
+@media(max-width:1000px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .card:last-child{grid-column:1/-1}}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+</style>
+<section class="band menu" id="menu"><div class="wrap">
+  <div class="head">
+    <div><h2>On the menu</h2></div>
+    <div>
+      <p>Breakfast made to order, a display case baked fresh every morning, and coffee roasted by Salt Spring Coffee.</p>
+      <div class="tags" style="margin-top:12px"><span class="tag">Organic &amp; fair trade</span><span class="tag">Gluten-free options</span><span class="tag">Vegan options</span><span class="tag">Licensed</span></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="card"><h3>Breakfast</h3><p class="sub">Served from opening</p><div id="m-bk"></div></div>
+    <div class="card"><h3>Display case &amp; lunch</h3><p class="sub">Hot, cold, grab and go</p><div id="m-case"></div></div>
+    <div class="card"><h3>Drinks</h3><p class="sub">8, 12 and 16 oz. Hot or iced.</p><div id="m-drink"></div></div>
+  </div>
+  <p class="note">Prices are in Canadian dollars and may change. The display case and soups rotate daily, so ask at the counter for today's lineup.</p>
+</div></section>
+
+<style>
+.art{background:var(--peach);color:light-dark(#2a1d14,#fbe9dc)}
+.art .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;align-items:start;margin-bottom:32px}
+.art .kick{font-weight:700;font-size:15px;margin:0 0 8px}
+.art h2{margin-bottom:10px}
+.art .dates{font-weight:700;font-size:18px;margin:0}
+.art .bio p{margin:0 0 12px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.work{margin:0;background:light-dark(#fff,#2a1d14);border-radius:14px;padding:12px 12px 14px}
+.work svg{display:block;width:100%;aspect-ratio:4/5;border-radius:6px}
+.work figcaption{margin-top:10px;font-size:15px;line-height:1.35}
+.work b{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:18px}
+.work span{color:light-dark(#6b5444,#d8bfae)}
+.work .pr{float:right;font-weight:700;color:inherit;white-space:nowrap}
+.art .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.art .btn.ghost{color:inherit}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.art .intro{grid-template-columns:1fr}}
+</style>
+<section class="band art" id="art"><div class="wrap">
+  <div class="intro">
+    <div>
+      <p class="kick">Now on our walls</p>
+      <h2 id="a-show"></h2>
+      <p class="dates" id="a-dates"></p>
+    </div>
+    <div class="bio">
+      <h3 id="a-name" style="margin-bottom:10px"></h3>
+      <div id="a-bio"></div>
+      <div class="cta" id="a-cta"></div>
+    </div>
+  </div>
+  <div class="gal" id="a-works"></div>
+  <p class="sample" style="color:inherit;opacity:.8">Sample artist and artworks shown until the current show's details are added. Every piece is for sale; ask at the counter.</p>
+</div></section>
+
+<style>
+.ev-list{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--green)}
+.ev{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.cal{width:78px;text-align:center;border-radius:12px;background:var(--tint);padding:8px 0}
+.cal small{display:block;font-size:13px;font-weight:700;color:var(--red)}
+.cal b{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1;color:var(--green)}
+.ev h3{font-size:22px;margin-bottom:4px}
+.ev p{margin:0;color:var(--soft)}
+.ev .t{font-weight:700;white-space:nowrap}
+.ev-empty{padding:20px 0;color:var(--soft)}
+.ev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px}
+.ev-head p{margin:0;color:var(--soft);max-width:34em}
+@media(max-width:600px){.ev{grid-template-columns:auto minmax(0,1fr)}.ev .t{grid-column:2}}
+</style>
+<section class="band" id="events"><div class="wrap">
+  <div class="ev-head"><h2>Upcoming events</h2><p>Openings, tastings and evenings at the café. Want to host your own? See private rentals below.</p></div>
+  <div class="ev-list" id="ev-list"></div>
+  <p class="sample">Sample events shown until the real calendar is added.</p>
+</div></section>
+
+<style>
+.visit{background:var(--tint)}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:stretch}
+.vbox{background:var(--bg);border-radius:18px;padding:28px}
+table{width:100%;border-collapse:collapse;margin-top:14px}
+td{padding:10px 0;border-top:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.today td{font-weight:700;color:var(--red)}
+.addr{font-size:22px;font-family:Fraunces,Georgia,serif;margin:12px 0 4px}
+.vbox p{margin:8px 0;color:var(--soft)}
+.vbox .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(max-width:760px){.vgrid{grid-template-columns:1fr}}
+</style>
+<section class="band visit" id="visit"><div class="wrap">
+  <h2 style="margin-bottom:24px">Visit us in Ganges</h2>
+  <div class="vgrid">
+    <div class="vbox"><h3>Hours</h3><table id="htable"><tbody></tbody></table></div>
+    <div class="vbox"><h3>Find us</h3>
+      <div class="addr" id="v-addr"></div>
+      <p>In Ganges village, a short walk from the harbour, the ferry buses and the Saturday Market.</p>
+      <p>Phone <a class="phone-link"></a><br>Email <a class="mail-link" style="overflow-wrap:anywhere"></a></p>
+      <div class="cta"><a class="btn" id="map-link" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px;align-items:center}
+.story p{margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:16px}
+.fact{border-top:3px solid var(--green);padding-top:10px}
+.fact b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(30px,4vw,42px);color:var(--green);line-height:1.1}
+.fact span{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.story .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band story" id="story"><div class="wrap">
+  <div>
+    <h2 style="margin-bottom:18px">Where Salt Spring Coffee began</h2>
+    <p>Mickey and Robbyn McLeod opened a small roastery café here in 1996 with one idea: coffee that is good for the people who grow it, the land it grows on, and the people who drink it.</p>
+    <p>Today the roastery has moved off-island, but this is still the home café. It was recently renovated to use less energy, with island-made woodwork inside, and the kitchen cooks with organic and local ingredients whenever the season allows.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>1996</b><span>First cup poured on this spot</span></div>
+    <div class="fact"><b>100%</b><span>Organic, fair-trade coffee</span></div>
+    <div class="fact"><b>Local</b><span>Island eggs, bread and greens in season</span></div>
+  </div>
+</div></section>
+
+<style>
+.offer{background:var(--deep);color:#eef6f3}
+.offer .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.ocard{border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.ocard h3{color:#fff;margin-bottom:10px}
+.ocard p{margin:0 0 12px;color:#cfe2dc}
+.ocard ul{margin:0 0 16px;padding-left:18px;color:#cfe2dc}
+.ocard .btn{margin-top:auto;align-self:flex-start;background:#f6c8a4;border-color:#f6c8a4;color:#14201d}
+.offer h2{color:#fff}
+@media(max-width:1000px){.offer .grid{grid-template-columns:1fr 1fr}.offer .grid>:last-child{grid-column:1/-1}}
+@media(max-width:640px){.offer .grid{grid-template-columns:1fr}}
+</style>
+<section class="band offer"><div class="wrap">
+  <h2>More than a morning coffee</h2>
+  <div class="grid">
+    <div class="ocard" id="rentals"><h3>Private evening rentals</h3>
+      <p>Book the café after hours: birthdays, book launches, workshops, rehearsal dinners and team gatherings.</p>
+      <ul><li>Beverage service and light catering available</li><li>Tell us your setup and equipment needs</li><li>Short rental agreement and application form</li></ul>
+      <a class="btn" data-mail="After Hours Event Rental">Ask for the rental form</a>
+    </div>
+    <div class="ocard"><h3>Show your art here</h3>
+      <p>We host rotating shows by Salt Spring and Gulf Islands artists. Each show hangs for six weeks and starts with an opening night.</p>
+      <p>Send us a few images of your work and a short bio.</p>
+      <a class="btn" data-mail="Art show application">Apply to show</a>
+    </div>
+    <div class="ocard" id="catering"><h3>Catering</h3>
+      <p>Sandwiches, wraps, salads, soups and baking for meetings, retreats and celebrations around the island.</p>
+      <ul><li>Wraps and sandwiches from about $10 each</li><li>Salads from $3.95, sweets $2.50–$4.75</li><li>Vegan and gluten-free choices</li></ul>
+      <a class="btn" data-mail="Catering enquiry">Get a catering quote</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.jobs .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.jobs p{margin:8px 0 0;color:var(--soft);max-width:40em}
+</style>
+<section class="band jobs"><div class="wrap">
+  <div><h2>Work with us</h2><p>Afternoons and evenings off, a respectful team, full benefits for full-time permanent staff, and a free pound of coffee for every 40 hours worked.</p></div>
+  <a class="btn" href="mailto:ryan@saltspringcafekitchen.com?subject=Job%20application">Send your resume</a>
+</div></section>
+
+<style>
+.foot{background:var(--peach);color:light-dark(#2a1d14,#fbe9dc)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:24px 32px}
+.foot h3{font-size:24px;margin-bottom:8px}
+.foot h4{margin:0 0 8px;font-size:15px}
+.foot p{margin:0 0 6px;font-size:15px}
+.foot .small{grid-column:1/-1;font-size:14px;border-top:1px solid currentColor;padding-top:14px;opacity:.8}
+@media(max-width:760px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>:first-child{grid-column:1/-1}}
+</style>
+<footer class="band foot" id="contact"><div class="wrap">
+  <div><h3>Salt Spring Cafe &amp; Kitchen</h3><p>The home café of Salt Spring Coffee, Ganges, Salt Spring Island.</p></div>
+  <div><h4>Visit</h4><p id="f-addr"></p></div>
+  <div><h4>Hours</h4><div id="f-hrs"></div></div>
+  <div><h4>Contact</h4><p><a class="phone-link"></a></p><p style="overflow-wrap:anywhere"><a class="mail-link"></a></p><p><a href="https://www.saltspringcoffee.com" target="_blank" rel="noopener">Shop our coffee online</a></p></div>
+  <p class="small">We acknowledge that we work on the traditional territories of the Coast Salish peoples. © 2026 Salt Spring Cafe &amp; Kitchen.</p>
+</div></footer>
+
+<script>
+{
+/* ============================================================
+   SITE CONTENT: every price, hour, artist and event lives here.
+   Edit these lists and the whole page updates.
+   ============================================================ */
+const SITE={
+  phone:'(250) 537-0825',
+  email:'ganges@saltspringcafekitchen.com',
+  address:['109 McPhillips Ave','Salt Spring Island, BC V8K 2T6'],
+  map:'https://maps.app.goo.gl/4s7HQVFru4nnQfqz8',
+  // opening hours: [open, close] in 24h, Sunday first
+  hours:{Sun:['8:00','15:00'],Mon:['7:30','15:00'],Tue:['7:30','15:00'],Wed:['7:30','15:00'],Thu:['7:30','15:00'],Fri:['7:30','15:00'],Sat:['7:30','15:00']},
+  holidays:['8:00','15:00'],
+
+  // menu items: [name, price, short description, dietary tag]
+  breakfast:[
+   ['Plates & bennies',[
+    ['Locals Breakfast','$18.95','Two eggs, bacon, toast and jam, with potatoes, greens or half and half. Kids size $10.95.'],
+    ['Classic Benny','$20.95','Back bacon and poached eggs with house hollandaise on grilled ciabatta. Half $14.95.'],
+    ['Veggie Benny','$19.95','Arugula pesto and avocado under the eggs. Half $13.95.','V'],
+    ['Smoked Salmon Benny','$22.95','Weekends only. Smoked sockeye. Half $16.95.']]],
+   ['Quick & classic',[
+    ['Bagel Breakfast Sandwich','$9.95','Back bacon, egg and aged cheddar.'],
+    ['B.E.L.T.','$12.95','Bacon, egg, lettuce and tomato on ciabatta with garlic aioli.'],
+    ['Avocado Toast n Egg','$10.50','Smashed avocado on sourdough with a poached egg. Without egg $7.95.'],
+    ['Banana Oat Pancakes','$9.95','Organic, wheat-free, with maple syrup. Kids stack $6.95.','WF'],
+    ['Yoghurt & Granola','$6.95','Organic, finished with maple.'],
+    ['Smoked Salmon Bagel','$9.95','Weekdays. Lemon-dill cream cheese and sprouts.']]]
+  ],
+  caseAndLunch:[
+   ['Hot',[['Grass-fed Beef Philly','$12.95'],['Pesto Chicken Croissant','$10.25'],['Breakfast Wrap','$14.95'],['Veggie Burrito','$13.50','','V'],['Spanakopita','$6.95'],['Organic Egg Bites','$3.25']]],
+   ['Cold & grab and go',[['Chicken Club Wrap','$13.95'],['Spicy Capicollo Sandwich','$14.95'],['SSI Vegan Bowl','$16.95','','VG'],['Quinoa & Bean Salad','$6.95','','VG'],['Soup of the day','$4.95+','Tomato, cauliflower-turmeric, yam-ginger and more.']]],
+   ['Baked here',[['Avocado Brownie','$4.75','Gluten and dairy free.','GF'],['Blueberry Muffin','$4.50'],['Butter Croissant','$4.25'],['Date Square','$2.95','','VG']]]
+  ],
+  drinks:[
+   ['Coffee & espresso',[['Latte or Cappuccino'],['Canadiano'],['Mocha'],['Drip & pour-over']]],
+   ['Not coffee',[['Chai, Matcha & Golden Milk lattes'],['London Fog & organic teas'],['Hot chocolate & steamers'],['Smoothies','$11.50','Tropical Dream, Basic B(erry), Power 2 Ya.']]],
+   ['Tap & craft',[['SSI Kombucha','$5.95+'],['Local craft beer','$6.95+'],['Mimosa','$8.95'],['Wine by the glass','$10+'],['Mocktails','$8.95']]]
+  ],
+
+  // current art show (SAMPLE until real details arrive)
+  artist:{
+    name:'Wren Halloran',
+    show:'Tidelines',
+    from:'2026-11-28', to:'2027-01-09',
+    bio:['Wren paints the shorelines of the Gulf Islands at low tide: kelp, driftwood and the long light of a winter afternoon.',
+         'Working in acrylic and cold wax from a studio near Vesuvius Bay, she builds each painting in thin layers that she scrapes back to show the colours underneath.'],
+    link:'', linkLabel:'',
+    // works: [title, medium and size, price, colour palette for the placeholder image]
+    works:[
+      ['Low Tide, Long Harbour','Acrylic and cold wax, 24 × 30 in','$1,200',['#e9d8c4','#9fb7ad','#3d6b64','#22403c']],
+      ['Kelp Line','Acrylic on panel, 16 × 20 in','$650',['#f2e3cf','#c79a6b','#5f7f5a','#2b3b2f']],
+      ['Winter Light, Vesuvius','Acrylic and cold wax, 20 × 24 in','$900',['#f7e6d6','#e7a98a','#6f8fa0','#2e4756']],
+      ['Driftwood Study III','Mixed media on paper, 11 × 14 in','$380',['#efe6da','#b9a58c','#7c6f62','#3a332c']]
+    ]
+  },
+
+  // upcoming events (SAMPLE): past ones hide themselves
+  events:[
+    ['2026-12-12','4–6 pm','Tidelines: meet the artist','Drop by for a glass of wine, holiday treats and a walk through the show with the artist.'],
+    ['2026-12-17','6–8 pm','Regenerative coffee tasting','Taste three Regenerative Organic Certified coffees side by side and hear how they are grown.'],
+    ['2027-01-16','4–6 pm','New year, new show','Opening night for our next six-week artist show.']
+  ]
+};
+/* ============================================================ */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const row=([n,p,d,v])=>`<div class="item"><b>${esc(n)}${v?`<span class="v">${esc(v)}</span>`:''}</b><span class="p">${p?esc(p):''}</span>${d?`<small>${esc(d)}</small>`:''}</div>`;
+const block=g=>g.map(([h,items])=>(h?`<h4>${esc(h)}</h4>`:'')+items.map(row).join('')).join('');
+$('m-bk').innerHTML=block(SITE.breakfast);
+$('m-case').innerHTML=block(SITE.caseAndLunch);
+$('m-drink').innerHTML=block(SITE.drinks);
+
+/* contact details */
+const tel='tel:+1'+SITE.phone.replace(/\D/g,'');
+document.querySelectorAll('.phone-link').forEach(a=>{a.href=tel;a.textContent=SITE.phone;a.classList.add('nw')});
+document.querySelectorAll('.mail-link').forEach(a=>{a.href='mailto:'+SITE.email;a.textContent=SITE.email});
+document.querySelectorAll('[data-mail]').forEach(a=>{a.href='mailto:'+SITE.email+'?subject='+encodeURIComponent(a.dataset.mail)});
+document.querySelector('.addr-line').textContent=SITE.address[0]+', Ganges';
+$('v-addr').innerHTML=SITE.address.map(esc).join('<br>');
+$('f-addr').innerHTML=SITE.address.map(esc).join('<br>');
+$('map-link').href=SITE.map;
+
+/* hours */
+const keys=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const mins=t=>{const[h,m]=t.split(':').map(Number);return h*60+m};
+const fmt=t=>{let[h,m]=t.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return m?`${h}:${String(m).padStart(2,'0')} ${ap}`:`${h} ${ap}`};
+const span=d=>SITE.hours[keys[d]]?`${fmt(SITE.hours[keys[d]][0])} – ${fmt(SITE.hours[keys[d]][1])}`:'Closed';
+let now;
+try{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',minute:'numeric',year:'numeric',month:'2-digit',day:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;now={d:keys.indexOf(g('weekday').replace('.','').slice(0,3)),m:(+g('hour')%24)*60+(+g('minute')),iso:`${g('year')}-${g('month')}-${g('day')}`}}catch(e){const n=new Date();now={d:n.getDay(),m:n.getHours()*60+n.getMinutes(),iso:`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`}}
+if(now.d<0)now.d=new Date().getDay();
+const order=[1,2,3,4,5,6,0];
+$('htable').querySelector('tbody').innerHTML=order.map(d=>`<tr class="${d===now.d?'today':''}"><td>${names[d]}${d===now.d?' (today)':''}</td><td>${span(d)}</td></tr>`).join('')+`<tr><td>Holidays</td><td>${fmt(SITE.holidays[0])} – ${fmt(SITE.holidays[1])}</td></tr>`;
+const same=[1,2,3,4,5,6].every(d=>span(d)===span(1));
+const shortH=same?`Mon–Sat ${span(1)} · Sun ${span(0)}`:`Today ${span(now.d)}`;
+$('hrs-short').textContent=shortH;
+$('f-hrs').innerHTML=same?`<p>Mon–Sat ${esc(span(1))}</p><p>Sun &amp; holidays ${esc(span(0))}</p>`:order.map(d=>`<p>${keys[d]} ${esc(span(d))}</p>`).join('');
+const st=$('status'),h=SITE.hours[keys[now.d]];
+if(h&&now.m>=mins(h[0])&&now.m<mins(h[1])){st.innerHTML=`<i class="dot"></i>Open now · until ${esc(fmt(h[1]))}`}
+else{let nd=now.d,lbl='today';if(!h||now.m>=mins(h[0])){for(let i=1;i<=7;i++){nd=(now.d+i)%7;if(SITE.hours[keys[nd]])break}lbl=nd===(now.d+1)%7?'tomorrow':names[nd]}st.innerHTML=`<i class="dot off"></i>Closed · opens ${esc(lbl)} at ${esc(fmt(SITE.hours[keys[nd]][0]))}`}
+
+/* dates */
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const nice=s=>{const d=pd(s);return `${MON[d.getMonth()]} ${d.getDate()}`};
+
+/* art show */
+const A=SITE.artist;
+$('a-show').textContent=A.show;
+$('a-dates').textContent=`${nice(A.from)} – ${nice(A.to)}, ${pd(A.to).getFullYear()}`;
+$('a-name').textContent=A.name;
+$('a-bio').innerHTML=A.bio.map(p=>`<p>${esc(p)}</p>`).join('');
+$('a-cta').innerHTML=(A.link?`<a class="btn ghost" href="${esc(A.link)}" target="_blank" rel="noopener">${esc(A.linkLabel||'See more work')}</a>`:'')+`<a class="btn" href="mailto:${esc(SITE.email)}?subject=${encodeURIComponent('Enquiry about '+A.show)}">Ask about a piece</a>`;
+let s=11;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const paint=c=>{let g='';const hz=130+rnd()*60;g+=`<rect width="200" height="250" fill="${c[0]}"/>`;
+ for(let i=0;i<5;i++){const y=hz-40+i*10+rnd()*8;g+=`<path d="M0 ${y.toFixed(0)} C60 ${(y-20-rnd()*20).toFixed(0)} 120 ${(y+10).toFixed(0)} 200 ${(y-10-rnd()*15).toFixed(0)} L200 250 L0 250 Z" fill="${c[1]}" opacity=".35"/>`}
+ g+=`<path d="M0 ${hz.toFixed(0)} C70 ${(hz-30).toFixed(0)} 130 ${(hz+15).toFixed(0)} 200 ${(hz-12).toFixed(0)} L200 250 L0 250 Z" fill="${c[2]}"/>`;
+ for(let i=0;i<14;i++){const x=rnd()*200,y=hz+20+rnd()*90,w=20+rnd()*70;g+=`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${(2+rnd()*4).toFixed(1)}" fill="${c[i%2?0:1]}" opacity=".55"/>`}
+ g+=`<path d="M0 ${(hz+95).toFixed(0)} C80 ${(hz+75).toFixed(0)} 140 ${(hz+110).toFixed(0)} 200 ${(hz+90).toFixed(0)} L200 250 L0 250 Z" fill="${c[3]}"/>`;
+ g+=`<circle cx="${(40+rnd()*120).toFixed(0)}" cy="${(40+rnd()*40).toFixed(0)}" r="${(10+rnd()*14).toFixed(0)}" fill="#fff" opacity=".7"/>`;
+ return `<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`};
+$('a-works').innerHTML=A.works.map(([t,m,p,c])=>`<figure class="work">${paint(c)}<figcaption><span class="pr">${esc(p)}</span><b>${esc(t)}</b><span>${esc(m)}</span></figcaption></figure>`).join('');
+
+/* events */
+const up=SITE.events.filter(e=>e[0]>=now.iso).sort((a,b)=>a[0]<b[0]?-1:1);
+const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+$('ev-list').innerHTML=up.length?up.map(([d,t,ti,tx])=>{const x=pd(d);return `<div class="ev"><div class="cal"><small>${WD[x.getDay()]} · ${MON[x.getMonth()]}</small><b>${x.getDate()}</b></div><div><h3>${esc(ti)}</h3><p>${esc(tx)}</p></div><span class="t">${esc(t)}</span></div>`}).join(''):`<div class="ev-empty">No events on the calendar right now. Check back soon, or ask us about booking the café for your own evening.</div>`;
+
+/* harbour scene */
+let s2=7;const r2=()=>(s2=s2*16807%2147483647)/2147483647;
+let tr='';for(let x=-10;x<1220;x+=22+r2()*18){const sc=.55+r2()*.6,y=300+r2()*16;tr+=`<use href="#tree" transform="translate(${x.toFixed(0)} ${(y-62*sc).toFixed(0)}) scale(${sc.toFixed(2)})"/>`}
+$('forest').innerHTML=tr;
+let rp='';for(let i=0;i<26;i++){const x=r2()*1150,y=335+r2()*85,w=20+r2()*60;rp+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x+w).toFixed(0)}" y2="${y.toFixed(0)}"/>`}
+$('ripples').innerHTML=rp;
+let pl='';for(let x=60;x<1200;x+=120)pl+=`<rect x="${x}" y="440" width="3" height="80"/>`;
+$('planks').innerHTML=pl;
+}
+</script>
+</body>
+</html>
